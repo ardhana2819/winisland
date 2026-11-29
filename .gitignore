@@ -513,3 +513,6 @@ packaging/out/
 # Release and publish output
 publish/
 artifacts/
+
+# Local test builds, screenshots and recordings made while working with Claude (large, personal)
+Claude outputs/
